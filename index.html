@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Agrinho: Campo e Cidade</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f9f4;
+            color: #333;
+        }
+        header {
+            background-color: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            padding: 20px;
+        }
+        .section {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin: 10px;
+            padding: 20px;
+            flex: 1;
+            min-width: 300px;
+        }
+        .campo { border-top: 5px solid #4caf50; }
+        .cidade { border-top: 5px solid #2196f3; }
+        .quiz-container {
+            background: #fff;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        button {
+            background-color: #2e7d32;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        button:hover { background-color: #1b5e20; }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #333;
+            color: white;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Agrinho: Campo e Cidade</h1>
+        <p>Compreendendo as relações, a importância e a sustentabilidade entre os dois espaços.</p>
+    </header>
+
+    <div class="container">
+        <div class="section campo">
+            <h2>O Campo (Espaço Rural)</h2>
+            <p>O campo é o coração da produção de alimentos e matérias-primas. É onde encontramos a agricultura, a pecuária e a preservação ambiental. O Agrinho incentiva as práticas sustentáveis no campo para garantir o futuro do nosso planeta.</p>
+            <ul>
+                <li>Produção de alimentos saudáveis.</li>
+                <li>Preservação da fauna e flora.</li>
+                <li>Uso de tecnologias como drones e bioinsumos.</li>
+            </ul>
+        </div>
+
+        <div class="section cidade">
+            <h2>A Cidade (Espaço Urbano)</h2>
+            <p>A cidade é o centro industrial, comercial e de serviços. Ela consome o que é produzido no campo e, em troca, desenvolve tecnologias, máquinas e ferramentas que ajudam a melhorar o trabalho dos agricultores.</p>
+            <ul>
+                <li>Grandes centros de consumo e comércio.</li>
+                <li>Desenvolvimento de ciência e tecnologia.</li>
+                <li>Desafios de saneamento e sustentabilidade urbana.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="quiz-container">
+        <h2>Desafio Agrinho: Teste seus conhecimentos!</h2>
+        <p id="pergunta">Carregando pergunta...</p>
+        <div id="opcoes"></div>
+        <button id="btn-proximo" style="display:none;" onclick="proximaPergunta()">Próxima Pergunta</button>
+        <p id="resultado" style="font-weight: bold; margin-top: 15px;"></p>
+    </div>
+
+    <footer>
+        <p>Trabalho Escolar - Tema Agrinho | Desenvolvido com HTML e JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
